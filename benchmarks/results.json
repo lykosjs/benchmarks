@@ -1,0 +1,1933 @@
+{
+  "config": {
+    "DURATION": 10,
+    "WARMUP": 3,
+    "ROUNDS": 2,
+    "WORKERS": 4,
+    "WS_CLIENTS": 50
+  },
+  "summary": {
+    "hello": [
+      {
+        "Framework": "Gin (Go)",
+        "rps": 68262.6,
+        "avgLat": 3.255,
+        "p99": 8.5,
+        "maxLat": 75,
+        "mbps": 9.63515625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 98.3
+      },
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 60317.4,
+        "avgLat": 3.9050000000000002,
+        "p99": 7.5,
+        "maxLat": 56,
+        "mbps": 7.519140625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 52
+      },
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 50064.95,
+        "avgLat": 5.074999999999999,
+        "p99": 9,
+        "maxLat": 53,
+        "mbps": 6.347922587394715,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 49.6
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 26525.65,
+        "avgLat": 9.52,
+        "p99": 17.5,
+        "maxLat": 60,
+        "mbps": 5.339453125,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 129.2
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 24328.45,
+        "avgLat": 10.425,
+        "p99": 17.5,
+        "maxLat": 68,
+        "mbps": 5.4146484375,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 154.2
+      }
+    ],
+    "json": [
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 45436.3,
+        "avgLat": 5.365,
+        "p99": 8.5,
+        "maxLat": 55,
+        "mbps": 207.22500000000002,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 47.1
+      },
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 36472.5,
+        "avgLat": 7.09,
+        "p99": 11,
+        "maxLat": 57,
+        "mbps": 167.5375,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 44.2
+      },
+      {
+        "Framework": "Gin (Go)",
+        "rps": 35772.75,
+        "avgLat": 6.705,
+        "p99": 36.5,
+        "maxLat": 335,
+        "mbps": 183.146875,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 98.3
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 16702,
+        "avgLat": 15.225,
+        "p99": 30,
+        "maxLat": 82,
+        "mbps": 77.96562500476837,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 104.1
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 15114.9,
+        "avgLat": 16.855,
+        "p99": 29.5,
+        "maxLat": 100,
+        "mbps": 74.28906250476837,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 162.6
+      }
+    ],
+    "large": [
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 2057.2,
+        "avgLat": 31.13,
+        "p99": 71,
+        "maxLat": 133,
+        "mbps": 886.8,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 47.3
+      },
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 1657.35,
+        "avgLat": 39.39,
+        "p99": 91,
+        "maxLat": 163,
+        "mbps": 714.375,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 44.2
+      },
+      {
+        "Framework": "Gin (Go)",
+        "rps": 1563.45,
+        "avgLat": 40.84,
+        "p99": 139.5,
+        "maxLat": 349,
+        "mbps": 674,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 110.3
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 775.5,
+        "avgLat": 82.035,
+        "p99": 100,
+        "maxLat": 192,
+        "mbps": 334.4,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 163.5
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 742.3499999999999,
+        "avgLat": 85.725,
+        "p99": 113,
+        "maxLat": 210,
+        "mbps": 320.075,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 108
+      }
+    ],
+    "cpu": [
+      {
+        "Framework": "Gin (Go)",
+        "rps": 16466.6,
+        "avgLat": 5.955,
+        "p99": 51.5,
+        "maxLat": 158,
+        "mbps": 1.9825528240203858,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 110.3
+      },
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 2449.8,
+        "avgLat": 40.445,
+        "p99": 52,
+        "maxLat": 61,
+        "mbps": 0.32239990234375,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 49.3
+      },
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 2436.7,
+        "avgLat": 40.575,
+        "p99": 50,
+        "maxLat": 68,
+        "mbps": 0.320654296875,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 46.9
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 1609,
+        "avgLat": 61.57,
+        "p99": 80,
+        "maxLat": 143,
+        "mbps": 0.38515625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 121.3
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 1604.85,
+        "avgLat": 61.754999999999995,
+        "p99": 83.5,
+        "maxLat": 165,
+        "mbps": 0.34892578125,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 92.7
+      }
+    ],
+    "dynamic": [
+      {
+        "Framework": "Gin (Go)",
+        "rps": 72511.95000000001,
+        "avgLat": 3.0300000000000002,
+        "p99": 8.5,
+        "maxLat": 85,
+        "mbps": 10.37275390625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 110.3
+      },
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 61279.85,
+        "avgLat": 3.99,
+        "p99": 9.5,
+        "maxLat": 61,
+        "mbps": 7.751953125,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 52.2
+      },
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 49059.100000000006,
+        "avgLat": 4.875,
+        "p99": 10.5,
+        "maxLat": 65,
+        "mbps": 6.115234375,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 49.6
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 25045.699999999997,
+        "avgLat": 9.995000000000001,
+        "p99": 26,
+        "maxLat": 116,
+        "mbps": 5.041796875,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 91.1
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 22026.050000000003,
+        "avgLat": 11.47,
+        "p99": 20.5,
+        "maxLat": 94,
+        "mbps": 5.1697265625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 116.4
+      }
+    ],
+    "jwt": [
+      {
+        "Framework": "Gin (Go)",
+        "rps": 68787.65,
+        "avgLat": 3.225,
+        "p99": 23.5,
+        "maxLat": 99,
+        "mbps": 11.020605468749999,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 110.5
+      },
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 28652.95,
+        "avgLat": 8.879999999999999,
+        "p99": 13.5,
+        "maxLat": 68,
+        "mbps": 4.101416015625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 49.8
+      },
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 27890.8,
+        "avgLat": 8.715,
+        "p99": 13.5,
+        "maxLat": 58,
+        "mbps": 4.442236337661743,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 57.7
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 8029.65,
+        "avgLat": 31.525000000000002,
+        "p99": 55.5,
+        "maxLat": 139,
+        "mbps": 1.9681396484375,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 90.6
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 7721.95,
+        "avgLat": 32.64,
+        "p99": 48,
+        "maxLat": 176,
+        "mbps": 2.061865234375,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 115.6
+      }
+    ],
+    "validation": [
+      {
+        "Framework": "Gin (Go)",
+        "rps": 66539.8,
+        "avgLat": 3.345,
+        "p99": 10.5,
+        "maxLat": 82,
+        "mbps": 11.675,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 110.5
+      },
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 49252.649999999994,
+        "avgLat": 5.1,
+        "p99": 10.5,
+        "maxLat": 56,
+        "mbps": 7.6646484375,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 53.4
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 19645.5,
+        "avgLat": 12.815000000000001,
+        "p99": 24,
+        "maxLat": 84,
+        "mbps": 4.8300781297683715,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 102.8
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 13350.05,
+        "avgLat": 19.655,
+        "p99": 32.5,
+        "maxLat": 109,
+        "mbps": 3.4169921875,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 128.6
+      },
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 13077.8,
+        "avgLat": 19.11,
+        "p99": 30,
+        "maxLat": 83,
+        "mbps": 2.2823730516433716,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 48.3
+      }
+    ],
+    "pipeline": [
+      {
+        "Framework": "Gin (Go)",
+        "rps": 60840.35,
+        "avgLat": 41.39,
+        "p99": 314.5,
+        "maxLat": 985,
+        "mbps": 311.475,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 110.5
+      },
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 57104.399999999994,
+        "avgLat": 44.435,
+        "p99": 72.5,
+        "maxLat": 100,
+        "mbps": 291.2625000047684,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 47.9
+      },
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 50792.3,
+        "avgLat": 49.995,
+        "p99": 83.5,
+        "maxLat": 125,
+        "mbps": 259.046875,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 45.7
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 21763.75,
+        "avgLat": 117.025,
+        "p99": 611.5,
+        "maxLat": 2902,
+        "mbps": 112.915625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 121.3
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 20698.6,
+        "avgLat": 122.62,
+        "p99": 423,
+        "maxLat": 3895,
+        "mbps": 107.840625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 157.7
+      }
+    ],
+    "websocket": [
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 66160.8,
+        "avgLat": 0.7567705179995367,
+        "p99": 1.9968999999691732,
+        "maxLat": 5.84070000005886,
+        "mbps": 8.07626953125,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 55.3
+      },
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 59294.149999999994,
+        "avgLat": 0.8445238102374248,
+        "p99": 2.499800000106916,
+        "maxLat": 23.677200000034645,
+        "mbps": 7.238055419921874,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 58.4
+      },
+      {
+        "Framework": "Gin (Go)",
+        "rps": 43294.5,
+        "avgLat": 1.1626855323981438,
+        "p99": 4.630149999982677,
+        "maxLat": 45.97259999997914,
+        "mbps": 5.28497314453125,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 110.5
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 34070.1,
+        "avgLat": 1.4740911496317293,
+        "p99": 4.290249999961816,
+        "maxLat": 24.123299999977462,
+        "mbps": 4.15894775390625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 151.7
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 30127.45,
+        "avgLat": 1.660811467243101,
+        "p99": 4.139150000002701,
+        "maxLat": 17.852399999974295,
+        "mbps": 3.677667236328125,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 150.7
+      }
+    ],
+    "stress": [
+      {
+        "Framework": "Elysia (Bun)",
+        "rps": 38756.7,
+        "avgLat": 26.275,
+        "p99": 50,
+        "maxLat": 181,
+        "mbps": 177.55625,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 49.7
+      },
+      {
+        "Framework": "Gin (Go)",
+        "rps": 38605.899999999994,
+        "avgLat": 31.6,
+        "p99": 62,
+        "maxLat": 270,
+        "mbps": 197.6375,
+        "errors": 454,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 110.5
+      },
+      {
+        "Framework": "LykosJS (Bun)",
+        "rps": 34453.85,
+        "avgLat": 29.685,
+        "p99": 48,
+        "maxLat": 146,
+        "mbps": 157.32968750476837,
+        "errors": 0,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 47.7
+      },
+      {
+        "Framework": "Express (Node)",
+        "rps": 16408.9,
+        "avgLat": 106.975,
+        "p99": 1559,
+        "maxLat": 4566,
+        "mbps": 80.96328125,
+        "errors": 1624,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 134.6
+      },
+      {
+        "Framework": "NestJS (Node)",
+        "rps": 14501.3,
+        "avgLat": 121.405,
+        "p99": 873.5,
+        "maxLat": 3661,
+        "mbps": 71.76406250476836,
+        "errors": 1508,
+        "timeouts": 0,
+        "non2xx": 0,
+        "peakRss": 158.1
+      }
+    ]
+  },
+  "memory": [
+    {
+      "Framework": "LykosJS (Bun)",
+      "idle": 40.2,
+      "peak": 55.3,
+      "final": 45.2
+    },
+    {
+      "Framework": "Elysia (Bun)",
+      "idle": 39.8,
+      "peak": 58.4,
+      "final": 47.9
+    },
+    {
+      "Framework": "Gin (Go)",
+      "idle": 16.5,
+      "peak": 110.5,
+      "final": 110.5
+    },
+    {
+      "Framework": "Express (Node)",
+      "idle": 70.8,
+      "peak": 151.7,
+      "final": 117.7
+    },
+    {
+      "Framework": "NestJS (Node)",
+      "idle": 85.2,
+      "peak": 163.5,
+      "final": 131.8
+    }
+  ],
+  "overall": [
+    {
+      "Framework": "Gin (Go)",
+      "score": 88.16591219211257,
+      "perScenario": [
+        100, 78.73165288546822, 75.99893058526152, 100, 100, 100, 100, 100,
+        65.4382957884427, 99.6109059852877, 50.04524886877828
+      ]
+    },
+    {
+      "Framework": "Elysia (Bun)",
+      "score": 80.04425080503651,
+      "perScenario": [
+        88.36083008851112, 100, 100, 14.877388167563435, 84.51000145493258,
+        40.5462317727092, 74.01983474552071, 93.85942059833646,
+        89.62127120591043, 100, 94.6917808219178
+      ]
+    },
+    {
+      "Framework": "LykosJS (Bun)",
+      "score": 68.21107941496558,
+      "perScenario": [
+        73.34169808943696, 80.27172106883702, 80.56338712813533,
+        14.797833189608056, 67.65657246840003, 41.65420682346323,
+        19.654101755640983, 83.48456246553481, 100, 88.89779057556501, 100
+      ]
+    },
+    {
+      "Framework": "Express (Node)",
+      "score": 33.02237643356534,
+      "perScenario": [
+        38.85824741512922, 36.75915512486712, 36.085455959556676,
+        9.746092089441657, 34.54009994214746, 11.673098295987725,
+        29.524434999804626, 35.771901377950655, 51.49590089599884,
+        42.338227970905685, 36.45352669742914
+      ]
+    },
+    {
+      "Framework": "NestJS (Node)",
+      "score": 29.894121329516132,
+      "perScenario": [
+        35.63950098589857, 33.26613302579655, 37.69686953140191,
+        9.771294620625994, 30.375751858831546, 11.225779627593035,
+        20.063255374978585, 34.021171804567196, 45.53670753678916,
+        37.416240288775874, 33.82262996941896
+      ]
+    }
+  ],
+  "raw": {
+    "hello": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 50558.4,
+          "avgLat": 4.97,
+          "p99": 9,
+          "maxLat": 53,
+          "mbps": 6.37890625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 46
+        },
+        {
+          "rps": 49571.5,
+          "avgLat": 5.18,
+          "p99": 9,
+          "maxLat": 46,
+          "mbps": 6.3169389247894285,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 49.6
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 67661.5,
+          "avgLat": 3.28,
+          "p99": 9,
+          "maxLat": 75,
+          "mbps": 9.5505859375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 34.1
+        },
+        {
+          "rps": 68863.7,
+          "avgLat": 3.23,
+          "p99": 8,
+          "maxLat": 70,
+          "mbps": 9.7197265625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.3
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 26279.3,
+          "avgLat": 9.74,
+          "p99": 18,
+          "maxLat": 60,
+          "mbps": 5.36328125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 108.6
+        },
+        {
+          "rps": 26772,
+          "avgLat": 9.3,
+          "p99": 17,
+          "maxLat": 52,
+          "mbps": 5.315625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 129.2
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 24433.5,
+          "avgLat": 10.51,
+          "p99": 18,
+          "maxLat": 68,
+          "mbps": 5.479296875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 125.9
+        },
+        {
+          "rps": 24223.4,
+          "avgLat": 10.34,
+          "p99": 17,
+          "maxLat": 56,
+          "mbps": 5.35,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 154.2
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 56860.5,
+          "avgLat": 4.09,
+          "p99": 8,
+          "maxLat": 56,
+          "mbps": 7.11796875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 48.9
+        },
+        {
+          "rps": 63774.3,
+          "avgLat": 3.72,
+          "p99": 7,
+          "maxLat": 45,
+          "mbps": 7.9203125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 52
+        }
+      ]
+    },
+    "json": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 32121.2,
+          "avgLat": 8.08,
+          "p99": 13,
+          "maxLat": 57,
+          "mbps": 148.3875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 40.9
+        },
+        {
+          "rps": 40823.8,
+          "avgLat": 6.1,
+          "p99": 9,
+          "maxLat": 46,
+          "mbps": 186.6875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 44.2
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 38112.2,
+          "avgLat": 6.24,
+          "p99": 20,
+          "maxLat": 85,
+          "mbps": 195.125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 38.1
+        },
+        {
+          "rps": 33433.3,
+          "avgLat": 7.17,
+          "p99": 53,
+          "maxLat": 335,
+          "mbps": 171.16875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.3
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 16653.1,
+          "avgLat": 15.27,
+          "p99": 34,
+          "maxLat": 61,
+          "mbps": 78.1875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 104.1
+        },
+        {
+          "rps": 16750.9,
+          "avgLat": 15.18,
+          "p99": 26,
+          "maxLat": 82,
+          "mbps": 77.74375000953674,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 101
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 16858.6,
+          "avgLat": 15.07,
+          "p99": 26,
+          "maxLat": 63,
+          "mbps": 78.93125000953674,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 120.8
+        },
+        {
+          "rps": 13371.2,
+          "avgLat": 18.64,
+          "p99": 33,
+          "maxLat": 100,
+          "mbps": 69.646875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 162.6
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 46006.1,
+          "avgLat": 5.3,
+          "p99": 8,
+          "maxLat": 55,
+          "mbps": 210.05,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 43
+        },
+        {
+          "rps": 44866.5,
+          "avgLat": 5.43,
+          "p99": 9,
+          "maxLat": 49,
+          "mbps": 204.4,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 47.1
+        }
+      ]
+    },
+    "large": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 1375.7,
+          "avgLat": 46.17,
+          "p99": 113,
+          "maxLat": 163,
+          "mbps": 592.9,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 41.6
+        },
+        {
+          "rps": 1939,
+          "avgLat": 32.61,
+          "p99": 69,
+          "maxLat": 119,
+          "mbps": 835.85,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 44.2
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 1516.4,
+          "avgLat": 42.33,
+          "p99": 144,
+          "maxLat": 349,
+          "mbps": 653.8,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.1
+        },
+        {
+          "rps": 1610.5,
+          "avgLat": 39.35,
+          "p99": 135,
+          "maxLat": 247,
+          "mbps": 694.2,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 110.3
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 743.4,
+          "avgLat": 85.53,
+          "p99": 118,
+          "maxLat": 210,
+          "mbps": 320.525,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 108
+        },
+        {
+          "rps": 741.3,
+          "avgLat": 85.92,
+          "p99": 108,
+          "maxLat": 157,
+          "mbps": 319.625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 101
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 769.5,
+          "avgLat": 82.73,
+          "p99": 101,
+          "maxLat": 192,
+          "mbps": 331.8,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 130
+        },
+        {
+          "rps": 781.5,
+          "avgLat": 81.34,
+          "p99": 99,
+          "maxLat": 149,
+          "mbps": 337,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 163.5
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 1820.1,
+          "avgLat": 34.79,
+          "p99": 82,
+          "maxLat": 133,
+          "mbps": 784.6,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 42.7
+        },
+        {
+          "rps": 2294.3,
+          "avgLat": 27.47,
+          "p99": 60,
+          "maxLat": 82,
+          "mbps": 989,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 47.3
+        }
+      ]
+    },
+    "cpu": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 2460.9,
+          "avgLat": 40.19,
+          "p99": 48,
+          "maxLat": 66,
+          "mbps": 0.3238525390625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 43.7
+        },
+        {
+          "rps": 2412.5,
+          "avgLat": 40.96,
+          "p99": 52,
+          "maxLat": 68,
+          "mbps": 0.3174560546875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 46.9
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 17088,
+          "avgLat": 5.48,
+          "p99": 48,
+          "maxLat": 131,
+          "mbps": 2.055615234375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.1
+        },
+        {
+          "rps": 15845.2,
+          "avgLat": 6.43,
+          "p99": 55,
+          "maxLat": 158,
+          "mbps": 1.9094904136657715,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 110.3
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 1604,
+          "avgLat": 61.78,
+          "p99": 81,
+          "maxLat": 161,
+          "mbps": 0.3487548828125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 89
+        },
+        {
+          "rps": 1605.7,
+          "avgLat": 61.73,
+          "p99": 86,
+          "maxLat": 165,
+          "mbps": 0.3490966796875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 92.7
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 1627.2,
+          "avgLat": 60.87,
+          "p99": 83,
+          "maxLat": 143,
+          "mbps": 0.389501953125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 121.3
+        },
+        {
+          "rps": 1590.8,
+          "avgLat": 62.27,
+          "p99": 77,
+          "maxLat": 137,
+          "mbps": 0.380810546875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.6
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 2452.8,
+          "avgLat": 40.4,
+          "p99": 51,
+          "maxLat": 56,
+          "mbps": 0.3227783203125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 45.8
+        },
+        {
+          "rps": 2446.8,
+          "avgLat": 40.49,
+          "p99": 53,
+          "maxLat": 61,
+          "mbps": 0.322021484375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 49.3
+        }
+      ]
+    },
+    "dynamic": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 46964.8,
+          "avgLat": 5.08,
+          "p99": 13,
+          "maxLat": 52,
+          "mbps": 5.839453125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 47.1
+        },
+        {
+          "rps": 51153.4,
+          "avgLat": 4.67,
+          "p99": 8,
+          "maxLat": 65,
+          "mbps": 6.391015625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 49.6
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 69701.1,
+          "avgLat": 3.17,
+          "p99": 9,
+          "maxLat": 64,
+          "mbps": 9.9705078125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.1
+        },
+        {
+          "rps": 75322.8,
+          "avgLat": 2.89,
+          "p99": 8,
+          "maxLat": 85,
+          "mbps": 10.775,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 110.3
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 25084.3,
+          "avgLat": 9.98,
+          "p99": 36,
+          "maxLat": 116,
+          "mbps": 4.963671875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 89.1
+        },
+        {
+          "rps": 25007.1,
+          "avgLat": 10.01,
+          "p99": 16,
+          "maxLat": 77,
+          "mbps": 5.119921875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 91.1
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 24892.4,
+          "avgLat": 10.06,
+          "p99": 18,
+          "maxLat": 64,
+          "mbps": 5.55234375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 112.7
+        },
+        {
+          "rps": 19159.7,
+          "avgLat": 12.88,
+          "p99": 23,
+          "maxLat": 94,
+          "mbps": 4.787109375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 116.4
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 59355,
+          "avgLat": 4.15,
+          "p99": 12,
+          "maxLat": 55,
+          "mbps": 7.5677734375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 46.7
+        },
+        {
+          "rps": 63204.7,
+          "avgLat": 3.83,
+          "p99": 7,
+          "maxLat": 61,
+          "mbps": 7.9361328125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 52.2
+        }
+      ]
+    },
+    "jwt": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 29368,
+          "avgLat": 8.85,
+          "p99": 12,
+          "maxLat": 53,
+          "mbps": 4.250390625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 48.2
+        },
+        {
+          "rps": 27937.9,
+          "avgLat": 8.91,
+          "p99": 15,
+          "maxLat": 68,
+          "mbps": 3.95244140625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 49.8
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 70676.4,
+          "avgLat": 3.12,
+          "p99": 22,
+          "maxLat": 77,
+          "mbps": 11.32265625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.1
+        },
+        {
+          "rps": 66898.9,
+          "avgLat": 3.33,
+          "p99": 25,
+          "maxLat": 99,
+          "mbps": 10.7185546875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 110.5
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 8611.3,
+          "avgLat": 29.21,
+          "p99": 47,
+          "maxLat": 139,
+          "mbps": 2.110546875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 86.3
+        },
+        {
+          "rps": 7448,
+          "avgLat": 33.84,
+          "p99": 64,
+          "maxLat": 137,
+          "mbps": 1.825732421875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 90.6
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 7917.9,
+          "avgLat": 31.8,
+          "p99": 47,
+          "maxLat": 123,
+          "mbps": 2.1142578125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 113
+        },
+        {
+          "rps": 7526,
+          "avgLat": 33.48,
+          "p99": 49,
+          "maxLat": 176,
+          "mbps": 2.00947265625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 115.6
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 28817.5,
+          "avgLat": 8.4,
+          "p99": 12,
+          "maxLat": 58,
+          "mbps": 4.589453134536743,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 56.3
+        },
+        {
+          "rps": 26964.1,
+          "avgLat": 9.03,
+          "p99": 15,
+          "maxLat": 55,
+          "mbps": 4.295019540786743,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 57.7
+        }
+      ]
+    },
+    "validation": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 13139,
+          "avgLat": 19.03,
+          "p99": 32,
+          "maxLat": 83,
+          "mbps": 2.293261728286743,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 46.2
+        },
+        {
+          "rps": 13016.6,
+          "avgLat": 19.19,
+          "p99": 28,
+          "maxLat": 67,
+          "mbps": 2.271484375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 48.3
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 68290.3,
+          "avgLat": 3.24,
+          "p99": 10,
+          "maxLat": 78,
+          "mbps": 11.98203125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.1
+        },
+        {
+          "rps": 64789.3,
+          "avgLat": 3.45,
+          "p99": 11,
+          "maxLat": 82,
+          "mbps": 11.36796875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 110.5
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 21633.1,
+          "avgLat": 11.63,
+          "p99": 23,
+          "maxLat": 64,
+          "mbps": 5.062890625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 102
+        },
+        {
+          "rps": 17657.9,
+          "avgLat": 14,
+          "p99": 25,
+          "maxLat": 84,
+          "mbps": 4.597265634536743,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 102.8
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 13623.7,
+          "avgLat": 19.24,
+          "p99": 33,
+          "maxLat": 108,
+          "mbps": 3.483984375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 122.1
+        },
+        {
+          "rps": 13076.4,
+          "avgLat": 20.07,
+          "p99": 32,
+          "maxLat": 109,
+          "mbps": 3.35,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 128.6
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 44886.6,
+          "avgLat": 5.61,
+          "p99": 13,
+          "maxLat": 51,
+          "mbps": 6.9158203125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 52.1
+        },
+        {
+          "rps": 53618.7,
+          "avgLat": 4.59,
+          "p99": 8,
+          "maxLat": 56,
+          "mbps": 8.4134765625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 53.4
+        }
+      ]
+    },
+    "pipeline": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 51141.5,
+          "avgLat": 49.66,
+          "p99": 86,
+          "maxLat": 121,
+          "mbps": 260.83125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 43.4
+        },
+        {
+          "rps": 50443.1,
+          "avgLat": 50.33,
+          "p99": 81,
+          "maxLat": 125,
+          "mbps": 257.2625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 45.7
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 61026.7,
+          "avgLat": 41.21,
+          "p99": 345,
+          "maxLat": 985,
+          "mbps": 312.45,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.1
+        },
+        {
+          "rps": 60654,
+          "avgLat": 41.57,
+          "p99": 284,
+          "maxLat": 769,
+          "mbps": 310.5,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 110.5
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 23158.2,
+          "avgLat": 109.47,
+          "p99": 618,
+          "maxLat": 1443,
+          "mbps": 120.15,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 120.8
+        },
+        {
+          "rps": 20369.3,
+          "avgLat": 124.58,
+          "p99": 605,
+          "maxLat": 2902,
+          "mbps": 105.68125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 121.3
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 21277,
+          "avgLat": 119.13,
+          "p99": 532,
+          "maxLat": 2407,
+          "mbps": 110.85625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 157.7
+        },
+        {
+          "rps": 20120.2,
+          "avgLat": 126.11,
+          "p99": 314,
+          "maxLat": 3895,
+          "mbps": 104.825,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 156.9
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 56892.6,
+          "avgLat": 44.57,
+          "p99": 74,
+          "maxLat": 100,
+          "mbps": 290.175,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 46.4
+        },
+        {
+          "rps": 57316.2,
+          "avgLat": 44.3,
+          "p99": 71,
+          "maxLat": 98,
+          "mbps": 292.35000000953676,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 47.9
+        }
+      ]
+    },
+    "websocket": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 68885.7,
+          "avgLat": 0.7256155518489504,
+          "p99": 1.8853000000817701,
+          "maxLat": 5.3540999999968335,
+          "mbps": 8.40889892578125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 54.4
+        },
+        {
+          "rps": 63435.9,
+          "avgLat": 0.7879254841501229,
+          "p99": 2.1084999998565763,
+          "maxLat": 5.84070000005886,
+          "mbps": 7.74364013671875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 55.3
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 39655.5,
+          "avgLat": 1.2604431670260996,
+          "p99": 5.175999999977648,
+          "maxLat": 45.97259999997914,
+          "mbps": 4.84075927734375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.1
+        },
+        {
+          "rps": 46933.5,
+          "avgLat": 1.064927897770188,
+          "p99": 4.0842999999877065,
+          "maxLat": 24.93029999989085,
+          "mbps": 5.72918701171875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 110.5
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 31725.3,
+          "avgLat": 1.57543920152044,
+          "p99": 5.011399999959394,
+          "maxLat": 24.123299999977462,
+          "mbps": 3.87271728515625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 119.4
+        },
+        {
+          "rps": 36414.9,
+          "avgLat": 1.3727430977430184,
+          "p99": 3.569099999964237,
+          "maxLat": 9.339699999894947,
+          "mbps": 4.44517822265625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 151.7
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 29220.2,
+          "avgLat": 1.7107721658304795,
+          "p99": 4.882499999948777,
+          "maxLat": 17.852399999974295,
+          "mbps": 3.5669189453125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 150.7
+        },
+        {
+          "rps": 31034.7,
+          "avgLat": 1.6108507686557225,
+          "p99": 3.3958000000566244,
+          "maxLat": 9.501899999799207,
+          "mbps": 3.78841552734375,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 145.8
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 61538.1,
+          "avgLat": 0.8129102770478366,
+          "p99": 2.302200000034645,
+          "maxLat": 23.677200000034645,
+          "mbps": 7.51197509765625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 58.4
+        },
+        {
+          "rps": 57050.2,
+          "avgLat": 0.876137343427013,
+          "p99": 2.6974000001791865,
+          "maxLat": 7.20810000016354,
+          "mbps": 6.9641357421875,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 58.3
+        }
+      ]
+    },
+    "stress": {
+      "LykosJS (Bun)": [
+        {
+          "rps": 32995.2,
+          "avgLat": 31.33,
+          "p99": 55,
+          "maxLat": 144,
+          "mbps": 150.53437500953675,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 46.7
+        },
+        {
+          "rps": 35912.5,
+          "avgLat": 28.04,
+          "p99": 41,
+          "maxLat": 146,
+          "mbps": 164.125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 47.7
+        }
+      ],
+      "Gin (Go)": [
+        {
+          "rps": 40326.7,
+          "avgLat": 26.68,
+          "p99": 57,
+          "maxLat": 235,
+          "mbps": 206.45,
+          "errors": 91,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 98.3
+        },
+        {
+          "rps": 36885.1,
+          "avgLat": 36.52,
+          "p99": 67,
+          "maxLat": 270,
+          "mbps": 188.825,
+          "errors": 363,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 110.5
+        }
+      ],
+      "Express (Node)": [
+        {
+          "rps": 17824.5,
+          "avgLat": 92.14,
+          "p99": 1418,
+          "maxLat": 2174,
+          "mbps": 84.1375,
+          "errors": 688,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 134.6
+        },
+        {
+          "rps": 14993.3,
+          "avgLat": 121.81,
+          "p99": 1700,
+          "maxLat": 4566,
+          "mbps": 77.7890625,
+          "errors": 936,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 117.7
+        }
+      ],
+      "NestJS (Node)": [
+        {
+          "rps": 16079.9,
+          "avgLat": 63.12,
+          "p99": 111,
+          "maxLat": 338,
+          "mbps": 76.20625,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 158.1
+        },
+        {
+          "rps": 12922.7,
+          "avgLat": 179.69,
+          "p99": 1636,
+          "maxLat": 3661,
+          "mbps": 67.32187500953674,
+          "errors": 1508,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 147.7
+        }
+      ],
+      "Elysia (Bun)": [
+        {
+          "rps": 39192.3,
+          "avgLat": 26.3,
+          "p99": 42,
+          "maxLat": 142,
+          "mbps": 180.4,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 48.7
+        },
+        {
+          "rps": 38321.1,
+          "avgLat": 26.25,
+          "p99": 58,
+          "maxLat": 181,
+          "mbps": 174.7125,
+          "errors": 0,
+          "timeouts": 0,
+          "non2xx": 0,
+          "peakRss": 49.7
+        }
+      ]
+    }
+  }
+}
