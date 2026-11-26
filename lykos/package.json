@@ -1,0 +1,22 @@
+{
+  "name": "lykos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --minify",
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@lykosjs/jwt": "^1.0.0",
+    "@socket.io/bun-engine": "^0.1.2",
+    "lykosjs": "^1.0.0",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.3"
+  }
+}
