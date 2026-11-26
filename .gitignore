@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+
+# Runtime files
+*.log
+logs/
+*.pid
+*.seed
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Bun
+bun.lockb
+# Keep bun.lock for reproducible installs
+
+# TypeScript
+*.tsbuildinfo
+
+# Go
+*.exe
+*.test
+*.out
+
+# Benchmark temporary files
+tmp/
+temp/
+*.tmp
+*.prof
+*.cpuprofile
+*.heapprofile
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test artifacts
+.nyc_output/
+playwright-report/
+test-results/
+
+# Local benchmark outputs
+benchmark-output/
+results/local/
+results/tmp/
+
+# Keep committed benchmark results
+!results/raw/
+!results/summaries/
